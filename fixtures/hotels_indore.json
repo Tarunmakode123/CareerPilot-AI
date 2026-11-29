@@ -1,0 +1,68 @@
+[
+  {
+    "id": "HT-IDR-001",
+    "name": "Sayaji Hotel Indore",
+    "location": "Vijay Nagar, Indore",
+    "rating": 4.6,
+    "review_count": 1420,
+    "price_per_night": 4200.0,
+    "currency": "INR",
+    "amenities": ["swimming pool", "free breakfast", "free wifi", "spa", "fine dining"],
+    "booking_url": "https://www.sayajihotels.com"
+  },
+  {
+    "id": "HT-IDR-002",
+    "name": "Radisson Blu Hotel Indore",
+    "location": "Ring Road, Indore",
+    "rating": 4.7,
+    "review_count": 1850,
+    "price_per_night": 5800.0,
+    "currency": "INR",
+    "amenities": ["swimming pool", "gym", "free breakfast", "free wifi", "business center"],
+    "booking_url": "https://www.radissonhotels.com"
+  },
+  {
+    "id": "HT-IDR-003",
+    "name": "Brilliant Convention Centre & Hotel",
+    "location": "Vijay Nagar, Indore",
+    "rating": 4.4,
+    "review_count": 890,
+    "price_per_night": 3400.0,
+    "currency": "INR",
+    "amenities": ["free wifi", "free breakfast", "conference halls", "fitness center"],
+    "booking_url": "https://www.brilliantconventioncentre.com"
+  },
+  {
+    "id": "HT-IDR-004",
+    "name": "Lemon Tree Hotel Indore",
+    "location": "South Tukoganj, Indore",
+    "rating": 4.2,
+    "review_count": 1100,
+    "price_per_night": 2900.0,
+    "currency": "INR",
+    "amenities": ["free wifi", "fitness center", "restaurant", "airport shuttle"],
+    "booking_url": "https://www.lemontreehotels.com"
+  },
+  {
+    "id": "HT-IDR-005",
+    "name": "Effotel Hotel by Sayaji",
+    "location": "Scheme No. 54, Commercial 2, Indore",
+    "rating": 4.1,
+    "review_count": 750,
+    "price_per_night": 2600.0,
+    "currency": "INR",
+    "amenities": ["free wifi", "breakfast buffet", "bar", "room service"],
+    "booking_url": "https://www.sayajihotels.com/effotel"
+  },
+  {
+    "id": "HT-IDR-006",
+    "name": "Hotel Shreemaya Residency",
+    "location": "Press Complex, AB Road, Indore",
+    "rating": 4.0,
+    "review_count": 620,
+    "price_per_night": 2200.0,
+    "currency": "INR",
+    "amenities": ["free wifi", "bakery", "restaurant", "parking"],
+    "booking_url": "https://www.shreemayahotels.com"
+  }
+]
