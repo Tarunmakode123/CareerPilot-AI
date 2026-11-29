@@ -4,9 +4,9 @@
   "private": true,
   "description": "CareerPilot AI: Autonomous Career Preparation & Job Application Agent",
   "scripts": {
-    "dev": "pnpm --prefix frontend dev",
-    "build": "pnpm --prefix frontend build",
-    "start": "pnpm --prefix frontend start",
-    "lint": "pnpm --prefix frontend lint"
+    "dev": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix frontend run start",
+    "lint": "npm --prefix frontend run lint"
   }
 }
