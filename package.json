@@ -1,0 +1,12 @@
+{
+  "name": "careerpilot-ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CareerPilot AI: Autonomous Career Preparation & Job Application Agent",
+  "scripts": {
+    "dev": "pnpm --prefix frontend dev",
+    "build": "pnpm --prefix frontend build",
+    "start": "pnpm --prefix frontend start",
+    "lint": "pnpm --prefix frontend lint"
+  }
+}
